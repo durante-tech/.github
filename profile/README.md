@@ -1,19 +1,17 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/durante-tech/.github/main/profile/assets/durante-banner.png" alt="Durante — technology built to keep going" width="100%">
-</p>
+# Durante
 
-# Technology built to keep going.
+Durante is a company in São Paulo that builds websites, systems and AI agents, and corrects building drawings. We work from scratch or from what you already use.
 
-Durante builds software and AI-assisted workflows that connect the work to its context, decisions and history. People set the direction, review the results and decide what happens next.
+Before the work begins, we agree with you on how you will check it, even the parts you can't see. AI helps write the code. We review it and take responsibility for it.
 
-## What we're working on
+## Some of our work
 
-- **[DuranteOS](https://duranteos.com/)** — also called Durante, a workspace for following AI-assisted work across sessions. It is in use in our own work, in development and available through restricted access.
-- **[Altyaa](https://altyaa.ai/)** — a SaaS product in production, with agents that prepare recommendations and actions for people to review.
-- **[AdCore Turbo](https://www.adcore.com.br/)** — an existing product-data platform undergoing migration and evolution.
+- **[Altyaa](https://durante.tech/en/work/altyaa/)**, built for a client: AI agents draft replies to customer reviews, and a person decides what to publish.
+- **[AeroCopilot](https://durante.tech/en/work/aerocopilot/)**, our own product: flight planning for pilots flying in Brazil.
+- **[AdCore Turbo](https://durante.tech/en/work/adcore-turbo/)**, an AdCore product we contributed to: product catalog, photos and sales channels in one place.
 
 ## In the open
 
-Explore our [public repositories](https://github.com/orgs/durante-tech/repositories?type=public). [mood-signal-agent](https://github.com/durante-tech/mood-signal-agent) is a small proof of concept for an agent using MCP tools; its example data is synthetic and it does not deliver notifications.
+[mood-signal-agent](https://github.com/durante-tech/mood-signal-agent) is a small proof of concept for an agent using MCP tools. Its example data is synthetic and it does not deliver notifications.
 
-[Visit Durante](https://durante.tech/en/) · [Explore DuranteOS](https://duranteos.com/) · [Get in touch](mailto:lucas.gertel@durante.tech)
+[See the work](https://durante.tech/en/work/) · [Tell us what you need](https://durante.tech/en/contact/) · contato@durante.tech
