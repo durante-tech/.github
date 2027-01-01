@@ -1,8 +1,8 @@
 # Durante
 
-Software and AI company. We build software for your business, or fix the software you already have.
+Durante created an AI system that builds what your business is missing. A specialist checks it, and you decide.
 
-Before we start, we agree with you on the test that shows it's ready. On work for your company, AI helps write the code, and a person at Durante reviews it and takes responsibility for it.
+Before we start, we agree with you on the test that shows it's ready. On work for your company, our AI builds it, and a specialist at Durante reviews it and takes responsibility for it.
 
 ## Some of our work
 
